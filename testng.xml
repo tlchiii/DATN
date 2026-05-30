@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+    </listeners>
+
+    <test name="CheckOut">
+        <classes>
+            <class name="testCases.CheckoutGroup1Test"/>
+            <class name="testCases.CheckoutGroup2Test"/>
+            <class name="testCases.CheckoutGroup3Test"/>
+            <class name="testCases.CheckoutGroup4Test"/>
+            <class name="testCases.CheckoutGroup5Test"/>
+        </classes>
+    </test>
+
+    <test name="AddressTest">
+        <classes>
+            <class name="testCases.AddAddressTest"/>
+<!--            <class name="testCases.AddressDDT"/>-->
+        </classes>
+    </test>
+</suite>

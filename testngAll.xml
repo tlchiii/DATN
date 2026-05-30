@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+    </listeners>
+
+    <parameter name="os" value="Windows"/>
+    <parameter name="browser" value="Chrome"/>
+
+<!--    <test name="LoginTest">-->
+<!--        <classes>-->
+<!--            <class name="testCases.LoginTest"/>-->
+<!--            <class name="testCases.LoginDDT"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="AddressTest">-->
+<!--        <classes>-->
+<!--            <class name="testCases.AddAddressTest"/>-->
+<!--            <class name="testCases.AddressDDT"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    -->
+<!--    <test name="SearchTest">-->
+<!--        <classes>-->
+<!--            <class name="testCases.SearchTest"/>-->
+<!--            <class name="testCases.SearchDDT"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+<!--    <test name="ProductDetail">-->
+<!--        <classes>-->
+<!--            <class name="testCases.ProductDetailTest"/>-->
+<!--            <class name="testCases.ProductDetailUserTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+    
+<!--    <test name="CartTest">-->
+<!--        <classes>-->
+<!--            <class name="testCases.CartTest"/>-->
+<!--            <class name="testCases.TotalCartTest"/>-->
+<!--            <class name="testCases.BuyInCartTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+   <test name="CheckOut">
+       <classes>
+           <class name="testCases.CheckoutGroup1Test"/>
+           <class name="testCases.CheckoutGroup2Test"/>
+           <class name="testCases.CheckoutGroup3Test"/>
+           <class name="testCases.CheckoutGroup4Test"/>
+           <class name="testCases.CheckoutGroup5Test"/>
+       </classes>
+   </test>
+
+<!--    <test verbose="2" preserve-order="true" name="CancelOrderTest">-->
+<!--        <classes>-->
+<!--            <class name="testCases.CancelOrderTest"/>-->
+<!--        </classes>-->
+<!--    </test>-->
+</suite>
